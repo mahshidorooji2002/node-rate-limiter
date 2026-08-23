@@ -1,0 +1,15 @@
+{
+  "name": "node-rate-limiter",
+  "version": "1.0.0",
+  "description": "Lightweight Express rate limiting middleware",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/example.js"
+  },
+  "keywords": ["rate-limit", "express", "middleware"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
